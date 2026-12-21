@@ -191,7 +191,7 @@ if (
 ):
 
     time_left = int(
-        1.30 - (time.time() - st.session_state.start)
+        90 - (time.time() - st.session_state.start)
     )
 
     if time_left > 0:
