@@ -5,7 +5,7 @@ import streamlit as st
 
 st.title("⏱️ เกมเติมศัพท์จับเวลา")
 st.subheader("🍎 Fruits & 🎒 Objects and Supplies")
-st.write("สุ่มคำศัพท์ 10 ข้อ ห้ามซ้ำกัน มีเวลา 30 วินาที")
+st.write("ตอบคำศัพท์ 10 ข้อ มีเวลา 1.30 นาที")
 
 # ----------------------------------------------------
 # 1. คลังคำศัพท์ พร้อม Emoji
@@ -191,7 +191,7 @@ if (
 ):
 
     time_left = int(
-        30 - (time.time() - st.session_state.start)
+        1.30 - (time.time() - st.session_state.start)
     )
 
     if time_left > 0:
